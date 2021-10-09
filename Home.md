@@ -6,6 +6,8 @@
 * <a href="https://github.com/hyunwoo-developer/wise_vaccine_life/wiki/회원-탈퇴">회원 탈퇴</a>
 * <a href="https://github.com/hyunwoo-developer/wise_vaccine_life/wiki/회원-전체-조회">회원 전체 조회</a>
 * <a href="https://github.com/hyunwoo-developer/wise_vaccine_life/wiki/회원-조회">회원 조회</a>
+
+
 * <a href="https://github.com/hyunwoo-developer/wise_vaccine_life/wiki/게시물-전체-조회">게시물 전체 조회</a>
 * <a href="https://github.com/hyunwoo-developer/wise_vaccine_life/wiki/게시물-조회">게시물 조회</a>
 * <a href="https://github.com/hyunwoo-developer/wise_vaccine_life/wiki/게시물-생성">게시물 생성</a>
