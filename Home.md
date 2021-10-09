@@ -3,3 +3,5 @@
 * <a href="https://github.com/hyunwoo-developer/wise_vaccine_life/wiki/로그인">로그인</a>
 * <a href="https://github.com/hyunwoo-developer/wise_vaccine_life/wiki/회원가입">회원가입</a>
 * <a href="https://github.com/hyunwoo-developer/wise_vaccine_life/wiki/게시글-업로드">게시글 업로드</a>
+* <a href="https://github.com/hyunwoo-developer/wise_vaccine_life/wiki/게시글-수정">게시글 수정</a>
+* <a href="https://github.com/hyunwoo-developer/wise_vaccine_life/wiki/게시글-삭제">게시글 삭제</a>
