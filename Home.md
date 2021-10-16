@@ -18,6 +18,3 @@
 * <a href="https://github.com/hyunwoo-developer/wise_vaccine_life/wiki/댓글-생성">댓글 생성</a>
 * <a href="https://github.com/hyunwoo-developer/wise_vaccine_life/wiki/댓글-수정">댓글 수정</a>
 * <a href="https://github.com/hyunwoo-developer/wise_vaccine_life/wiki/댓글-삭제">댓글 삭제</a>
-
-#### 엘라스틱 서치 통계용
-* <a href="https://github.com/hyunwoo-developer/wise_vaccine_life/wiki/회원-전체-조회">회원 전체 조회</a>
